@@ -1,0 +1,17 @@
+[
+  {
+    "id": "summarize-001",
+    "prompt": "Summarize the key benefits of using a message queue between two microservices.",
+    "expected_keywords": ["queue", "decouple", "reliab"]
+  },
+  {
+    "id": "explain-002",
+    "prompt": "Explain the difference between SQL and NoSQL databases in two sentences.",
+    "expected_keywords": ["schema", "relational", "document"]
+  },
+  {
+    "id": "debug-003",
+    "prompt": "A user reports that API responses are slow under load. List three likely causes.",
+    "expected_keywords": ["latency", "database", "cache"]
+  }
+]
